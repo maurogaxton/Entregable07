@@ -1,24 +1,52 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    
+}
+
 body {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, mimax(480px, 1fr));
   font-family: Arial, sans-serif;
   background: #ECDFC6;
   color: #1A2238;
-  max-width: 900px;
-  margin: 0 auto;
+  max-width: 480px;
   padding: 24px;
 }
-h1 { color:#1A2238; }
+
+div{
+  gap: 16px;
+  padding: 8px;
+  border : solid 1px  #ECDFC6 ; 
+  justify-content:space-between;
+  background-color: #1A2238;
+  color:#FF6216;
+}
+
+.catalogoItem{
+  display: flex;
+  justify-content:end;
+}
+.catalogoItem input{
+  flex: 1;
+}
+
+
+.botonAgregar {
+  display: flex;
+  justify-content: flex-end;
+  
+}
 
 .btn {
   background:#FF6216;
   color: #1A2238;
   border: none;
-  padding: 8px 16px;
-  border-radius: 6px;
+  font-size: medium;
+  padding: 16px 16px;
+  border-radius: 8px;
   cursor: pointer;
-}
-#contenedor {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 16px;
-  margin-top: 16px;
 }

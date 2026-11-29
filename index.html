@@ -1,14 +1,66 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
-  <title>Entregable 07r</title>
+  <title>Entregable 07</title>
   <link rel="stylesheet" href="styles/style.css" />
   <script src="js/main.js" defer></script>
 </head>
+
 <body>
-  <h1 id="titulo">Entregable 07</h1>
-  <button class="btn">Agregar</button>
-  <div id="contenedor"></div>
+
+  <!--  
+  <form id="form">
+        <input type="number" id="precio">
+
+        <select id="cuotas">
+            <option value="6">6 cuotas</option>
+            <option value="12">12 cuotas</option>
+        </select>
+        <button class="btn" id="calcular">Calcular</button>
+  </form>
+  
+  <h3>Resultado del calculo: <span id="calculo-cuota"></span></h3>
+-->
+  <div>
+    <form id="form-catalogo">
+
+      <div class="catalogoItem">
+        <label for="nombre"> Nombre: </label>
+        <input type="text" placeholder="Ej: Te negro La Virginia" id="nombre">
+      </div>
+
+      <div class="catalogoItem">
+        <label for="origen">Origen:</label>
+        <input type="text" placeholder="Ej: Argentina" id="origen">
+      </div>
+
+      <div class="catalogoItem">
+        <label for="presentacion">Presentacion:</label>
+        <input type="text" placeholder="Ej: 25 saquitos" id="presentacion">
+      </div>
+
+      <div class="catalogoItem">
+        <label for="precio">Precio: $ </label>
+        <input type="number" placeholder="Ej: 1500" id="precio">
+      </div>
+      <div class="catalogoItem">
+        <label for="stock">Stock: </label>
+        <input type="number" placeholder="Ej: 5" id="stock">
+      </div>
+
+      <div class="botonAgregar">
+        <button class="btn" id="agregar"> Agregar </button>
+      </div>
+
+    </form>
+  </div>
+
+  <div id="catalogo"></div>
+
+
+
 </body>
+
 </html>
