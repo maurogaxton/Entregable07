@@ -8,22 +8,23 @@
 }
 
 body {
-  display: grid;
+  display: flexbox;
   grid-template-columns: repeat(auto-fill, mimax(480px, 1fr));
   font-family: Arial, sans-serif;
   background: #ECDFC6;
   color: #1A2238;
   max-width: 480px;
   padding: 24px;
+  
 }
 
 div{
-  gap: 16px;
+  gap: 24px;
   padding: 8px;
-  border : solid 1px  #ECDFC6 ; 
+  border : solid 1px #FF6216;
   justify-content:space-between;
   background-color: #1A2238;
-  color:#FF6216;
+  color:#ECDFC6;
 }
 
 .catalogoItem{
@@ -34,8 +35,7 @@ div{
   flex: 1;
 }
 
-
-.botonAgregar {
+.botonAgregar  {
   display: flex;
   justify-content: flex-end;
   
@@ -46,7 +46,7 @@ div{
   color: #1A2238;
   border: none;
   font-size: medium;
-  padding: 16px 16px;
-  border-radius: 8px;
+  padding: 8px 8px;
+  border-radius: 4px;
   cursor: pointer;
 }

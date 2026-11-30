@@ -15,6 +15,7 @@ let card = document.createElement("div")
                     <h3 class="card-nombre">Producto: ${producto.nombre}</h3>
                     <p>Precio: $${producto.precio}</p>
                     <p>Stock: ${producto.stock}</p>
+                    <button class="btn" id="eliminar">Eliminar</button>
                     `
     products.appendChild(card)
 }) 
