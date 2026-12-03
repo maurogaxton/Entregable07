@@ -1,4 +1,4 @@
-//Carga inicial del listado de productos
+//Array inicial de productos
 const catalogo = [
     { id: 1, nombre: "Te negro La Virginia", origen: "Argentina", presentacion: "25 saquitos", precio: 1500, stock: 15 },
     { id: 2, nombre: "Te verde Taragüi", origen: "Argentina", presentacion: "25 saquitos", precio: 1850, stock: 25 },
