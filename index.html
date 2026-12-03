@@ -9,44 +9,53 @@
 </head>
 
 <body>
-
+  <div>
+    <h1>Entregable 7 - DOM y eventos</h1>
+  </div>
+  
+  <div>
+    <h2> Ingreso de productos nuevos </h2>
+  </div>
   
   <div>
     <form id="form-catalogo">
 
       <div class="catalogoItem">
         <label for="nombre"> Nombre: </label>
-        <input type="text" placeholder="Ej: Te negro La Virginia" id="nombre">
+        <input type="text" placeholder="Ej: Te negro La Virginia" required  id="nombre">
       </div>
 
       <div class="catalogoItem">
         <label for="origen">Origen:</label>
-        <input type="text" placeholder="Ej: Argentina" id="origen">
+        <input type="text" placeholder="Ej: Argentina" required id="origen">
       </div>
 
       <div class="catalogoItem">
         <label for="presentacion">Presentacion:</label>
-        <input type="text" placeholder="Ej: 25 saquitos" id="presentacion">
+        <input type="text" placeholder="Ej: 25 saquitos" required id="presentacion">
       </div>
 
       <div class="catalogoItem">
         <label for="precio">Precio: $ </label>
-        <input type="number" placeholder="Ej: 1500" id="precio">
+        <input type="number" placeholder="Ej: 1500" required id="precio">
       </div>
       <div class="catalogoItem">
         <label for="stock">Stock: </label>
-        <input type="number" placeholder="Ej: 5" id="stock">
+        <input type="number" placeholder="Ej: 5" required id="stock">
       </div>
 
       <div class="barraForm">
-        
+        <p id="mensaje"></p>
         <button class="btn" id="agregar" type="submit"> Agregar </button>
-        
       </div>
 
     </form>
-  </div>
 
+  
+  </div>
+  <div>
+    <h2>Listado de productos</h2>
+  </div>
   <div id="catalogo"></div>
 
 

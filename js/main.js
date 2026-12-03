@@ -26,19 +26,28 @@ function mostrarCatalogo() {
     })
 }
 
+//Elimina un objeto del array
 function eliminarItem(id, card) {
-
     const idBuscado = catalogo.findIndex(i => i.id === id);
     catalogo.splice(idBuscado, 1);
     mostrarCatalogo()
-
+    const msj = document.querySelector("#mensaje")
+    msj.textContent = "Producto con ID " + id + " fue eliminado"
 }
 
-// AgregaProducto
+// Agrega productos nuevos
 formCatalogo.addEventListener("submit", (e) => {
     e.preventDefault()
+    let nuevoId
+    if (catalogo.length===0) {
+        nuevoId = 1
+    }else{
+        nuevoId = catalogo[catalogo.length - 1].id
+        nuevoId++
+    }
+    
     const nuevoProducto = {
-        id: 6,
+        id: nuevoId,
         nombre: document.getElementById("nombre").value.trim(),
         origen: document.getElementById("origen").value.trim(),
         presentacion: document.getElementById("presentacion").value.trim(),
@@ -49,9 +58,36 @@ formCatalogo.addEventListener("submit", (e) => {
     catalogo.push(nuevoProducto)
     mostrarCatalogo()
     formCatalogo.reset()
+    const msj = document.querySelector("#mensaje")
+    msj.textContent = "¡Nuevo producto añadido!"
 })
-
-
 
 mostrarCatalogo()
 
+//Detecta cuando ingresamos algun contenido a los input
+let msjInput
+let inputNombre = document.getElementById("nombre")
+inputNombre.onkeyup = () => {
+    msjInput = document.querySelector("#mensaje")
+    msjInput.textContent = "Ingresando nombre..."
+}
+let inputOrigen = document.getElementById("origen")
+inputOrigen.onkeyup = () => {
+    msjInput = document.querySelector("#mensaje")
+    msjInput.textContent = "Ingresando origen..."
+}
+let inputPresentacion = document.getElementById("presentacion")
+inputPresentacion.onkeyup = () => {
+    msjInput = document.querySelector("#mensaje")
+    msjInput.textContent = "Ingresando presentacion..."
+}
+let inputPrecio = document.getElementById("precio")
+inputPrecio.onkeyup = () => {
+    msjInput = document.querySelector("#mensaje")
+    msjInput.textContent = "Ingresando precio..."
+}
+let inputStock = document.getElementById("stock")
+inputStock.onkeyup = () => {
+    msjInput = document.querySelector("#mensaje")
+    msjInput.textContent = "Ingresando stock..."
+}
