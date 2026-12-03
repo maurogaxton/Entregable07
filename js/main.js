@@ -86,8 +86,16 @@ inputPrecio.onkeyup = () => {
     msjInput = document.querySelector("#mensaje")
     msjInput.textContent = "Ingresando precio..."
 }
+inputPrecio.onchange = () => {
+    msjInput = document.querySelector("#mensaje")
+    msjInput.textContent = "Ingresando precio..."
+}
 let inputStock = document.getElementById("stock")
 inputStock.onkeyup = () => {
+    msjInput = document.querySelector("#mensaje")
+    msjInput.textContent = "Ingresando stock..."
+}
+inputStock.onchange = () => {
     msjInput = document.querySelector("#mensaje")
     msjInput.textContent = "Ingresando stock..."
 }
